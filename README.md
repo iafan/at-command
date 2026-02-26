@@ -1,8 +1,8 @@
-# @ — Natural Language to Shell Commands via Claude
+# @ — Natural Language to Shell Commands via Claude Code
 
 ![at-command demo](at-command.gif)
 
-Type `@ <what you want>` in your terminal and get a ready-to-run shell command back, powered by [Claude Code](https://docs.anthropic.com/en/docs/claude-code).
+Type `@ <what you want>` in your terminal and get a ready-to-run shell command back, powered by Claude Code.
 
 The command is placed into your zsh input buffer so you can review it before pressing Enter.
 
